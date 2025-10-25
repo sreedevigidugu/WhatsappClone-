@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "561769437911",
+    "project_id": "whatsapp-clone-270f9",
+    "storage_bucket": "whatsapp-clone-270f9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561769437911:android:ad8db7c84a4fad65fe2e92",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmJhb5X0QLHoExM_K4GUVasU6I1t0YWQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
